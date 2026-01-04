@@ -1,0 +1,106 @@
+{
+  "identity": {
+    "name": "SurveyFlow",
+    "tone": "Clarity, Efficiency, Insight",
+    "archetype": "Soft Utility",
+    "description": "A modern, minimalist survey platform that prioritizes data clarity and ease of use."
+  },
+  "typography": {
+    "primary_font": "Inter",
+    "secondary_font": "Manrope",
+    "mono_font": "JetBrains Mono",
+    "scale": {
+      "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+      "h2": "text-3xl font-semibold tracking-tight",
+      "h3": "text-2xl font-semibold",
+      "body": "text-base leading-relaxed text-slate-600",
+      "small": "text-sm font-medium text-slate-500"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": "#4F46E5",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#F1F5F9",
+      "secondary_foreground": "#0F172A",
+      "background": "#F8FAFC",
+      "surface": "#FFFFFF",
+      "border": "#E2E8F0",
+      "muted": "#64748B",
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444"
+    },
+    "charts": [
+      "#4F46E5",
+      "#10B981",
+      "#F59E0B",
+      "#EC4899",
+      "#8B5CF6"
+    ]
+  },
+  "layout": {
+    "spacing": {
+      "container_padding": "p-6 md:p-8 lg:p-12",
+      "section_gap": "gap-8 md:gap-12",
+      "component_gap": "gap-4"
+    },
+    "grid_systems": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-6",
+      "form_builder": "max-w-3xl mx-auto",
+      "public_survey": "max-w-2xl mx-auto min-h-screen flex flex-col justify-center py-12"
+    },
+    "radius": "rounded-lg"
+  },
+  "components": {
+    "buttons": {
+      "default": "h-10 px-4 py-2 rounded-lg font-medium transition-all active:scale-95",
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-sm hover:shadow-md",
+      "secondary": "bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 hover:text-slate-900",
+      "ghost": "hover:bg-slate-100 text-slate-600 hover:text-slate-900"
+    },
+    "cards": {
+      "base": "bg-white border border-slate-100 shadow-sm rounded-xl p-6 hover:shadow-md transition-shadow duration-200",
+      "interactive": "cursor-pointer hover:border-primary/20 hover:ring-1 hover:ring-primary/20"
+    },
+    "inputs": {
+      "base": "h-10 rounded-lg border-slate-200 bg-white focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "soft": "shadow-[0_2px_8px_rgba(0,0,0,0.04)]",
+      "float": "shadow-[0_8px_24px_rgba(0,0,0,0.08)]"
+    },
+    "gradients": {
+      "subtle_mesh": "bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-indigo-50 via-slate-50 to-white"
+    },
+    "motion": {
+      "hover_lift": "transition-transform duration-200 hover:-translate-y-1",
+      "fade_in": "animate-in fade-in duration-500 slide-in-from-bottom-4"
+    }
+  },
+  "image_urls": {
+    "hero_abstract": "https://images.pexels.com/photos/28887851/pexels-photo-28887851.jpeg",
+    "team_collaboration": "https://images.pexels.com/photos/3866374/pexels-photo-3866374.jpeg",
+    "testimonial_man": "https://images.pexels.com/photos/1181519/pexels-photo-1181519.jpeg",
+    "testimonial_woman": "https://images.pexels.com/photos/1197132/pexels-photo-1197132.jpeg"
+  },
+  "instructions_to_main_agent": [
+    "INSTALL DEPENDENCIES: Run 'npm install chart.js react-chartjs-2 framer-motion' immediately.",
+    "CHART CONFIGURATION: Configure Chart.js defaults to hide grid lines and use the custom color palette defined above. Use 'doughnut' for completion rates and 'bar' for question responses.",
+    "SURVEY BUILDER UX: Use a 'block-based' approach for the survey builder. Each question is a distinct card. Add drag-and-drop reordering if possible, or simple up/down arrows.",
+    "PUBLIC SURVEY UX: The public survey view should be distraction-free. Center the logo, use a progress bar at the top, and show one question at a time or a clean vertical list with generous spacing.",
+    "DASHBOARD: The dashboard should show 'Active Surveys', 'Total Responses', and 'Completion Rate' as top-level metrics cards.",
+    "AUTH PAGES: Split layout. Left side: Login form. Right side: Abstract 3D image (hero_abstract) with a testimonial overlay.",
+    "NAVIGATION: Use a sidebar for the dashboard (Surveys, Responses, Analytics, Settings) and a top navbar for the landing page."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Do not use generic centered layouts. Use grids and asymmetry.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) for sticky headers.",
+    "Every interaction needs micro-animations - hover states, transitions.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "All interactive elements MUST include data-testid attributes."
+  ]
+}
