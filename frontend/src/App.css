@@ -8,6 +8,10 @@ h1, h2, h3 {
   font-family: 'Manrope', sans-serif;
 }
 
+#emergent-badge {
+  display: none !important;
+}
+
 .survey-card {
   transition: all 0.2s ease;
 }
